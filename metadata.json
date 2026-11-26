@@ -1,0 +1,6 @@
+{
+  "name": "TECHZONE Egypt",
+  "description": "Premium bilingual electronics e-commerce storefront for Egypt in EGP with real-time order tracking, customer portal, and admin analytics & inventory dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
